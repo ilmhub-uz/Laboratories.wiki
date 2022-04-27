@@ -2,8 +2,6 @@
 
 ### 1. 
 
-###### Description
-
 Bitta butun son `N` ni o'qing va quyidagicha chop eting
 
 > - Agar `N < 0` bo'lsa  ⇒  **ichkarida o'yna** deb chop eting.
@@ -37,8 +35,6 @@ Kiritilgan sonning qiymatiga qarab **ichkarida o'yna** yoki **tashqarida o'yna**
 
 ### 2.
 
-###### Description
-
 Ikkita butun sonlar `N` va `M`larni o'qing. Agar ulardan biri boshqasining kvadratiga teng bo'lsa namunadagidek chop eting. Aks holda, **none** deb chop eting.
 
 ###### Input
@@ -68,8 +64,6 @@ Namunadagidek tenglama yoki **none** so'zi.
 <!-- PAGEBREAK -->
 
 ### 3.
-
-##### Description
 
 Ikkita butun son o'qing va kattasini chop eting.
 
@@ -101,8 +95,6 @@ Kiritilgan sonlarning kattarog'i.
 
 ### 4.
 
-##### Description
-
 Uchta butun sonlar o'qing. Kiritilgan sonlarning eng kattasini va eng kichigini chop eting.
 
 > - *Maksimum* va *minimum* qiymatlarning orasida ***space*** bo'lishi, *minimum* qiymatdan keyin esa bo'lmasligi kerak.
@@ -129,8 +121,6 @@ Kiritilgan sonlarning eng kattasi va eng kichigini orasida ***space*** bilan cho
 <!-- PAGEBREAK -->
 
 ### 5.
-
-###### Description
 
 Bitta musbat son o'qing va songa qarab alifbo harflarini quyidagicha chop eting:
 
@@ -169,8 +159,6 @@ Bo'linish-bo'linmasligiga ko'ra chop etlishi so'ralgan tegishli alifbo harfi (yu
 <!-- PAGEBREAK -->
 
 ### 6.
-
-##### Description
 
 Yilni anglatuvchi bitta butun musbat son `N`ni o'qing va kabisa yili yoki oddiy yil ekanligini aniqlaydigan dastur tuzing.
 
@@ -253,8 +241,6 @@ Agar kiritilgan yil kabisa yili bo'lsa **leap year** deb, aks holda **normal yea
 
 ### 8.
 
-##### Description
-
 `char` turdagi bitta belgi `c`ni o'qing. 
 
 > - Agar katta harf bo'lsa kichik harfga, kichik harf bo'lsa katta harfga aylantirib chop eting.
@@ -290,7 +276,7 @@ Bitta belgi `c`.
 
 ### 9.
 
-##### Description
+
 
 > - To'g'ri javobni anglatuvchi 3 ta butun sonlarni o'qing. Har bir son 0~9 oraliqda bo'lsin.
 > - Tahminni anglatuvchi 3 ta butun 0~9 oraliqdagi sonlarni o'qing.
@@ -337,8 +323,6 @@ Bitta belgi `c`.
 <!-- PAGEBREAK -->
 
 ### 10.
-
-##### Description
 
 Bitta operator va ikkita butun musbat sondan iborat ifodani bitta qatorda o'qing va shu ifodaning natijasini chop eting.
 
@@ -408,8 +392,6 @@ M tanlangan ichimlik uchun kiritilgan summani anglatadi. (`M` 100 ga karrali bo'
 
 ### 12.
 
-##### Description
-
 Bitta butun son kiriting va shu sonning juft yoki toq ekanini aniqlang.
 
 ###### Input
@@ -436,8 +418,6 @@ Bitta butun son `N`.
 
 ### 13.
 
-##### Description
-
 **2** ta son o'qing. Agar ikkala sonning yig'indisi **100** dan katta bo'lsa, `true` deb chop eting. Aks holda `false` deb chop eting.
 
 ###### Namuna 1
@@ -459,8 +439,6 @@ Bitta butun son `N`.
 <!-- PAGEBREAK -->
 
 ### 14.
-
-##### Description
 
 **3** ta son o'qing. Agar shu sonlar Pifagor sonlari bo'lsa, `true` deb chop eting. Aks holda `false` deb chop eting.
 
@@ -489,8 +467,6 @@ Bitta butun son `N`.
 <!-- PAGEBREAK -->
 
 ### 15.
-
-##### Description
 
 Bitta belgi (`char`) o'qing. Agar u belgi arifmetik operator bo'lsa `true` deb chop eting. Aks holda `false` deb chop eting.
 
@@ -524,8 +500,6 @@ Bitta belgi (`char`) o'qing. Agar u belgi arifmetik operator bo'lsa `true` deb c
 
 ### 16.
 
-## Description
-
 Bitta son o'qing. Agar u son `0` va `9` oraliqda bo'lsa, o'sha sonni o'zbekcha chop eting. Aks holda `boshqa` deb chop eting.
 
 > - so'zlar  kichik harflarda chop etilsin.
@@ -551,8 +525,6 @@ Bitta son o'qing. Agar u son `0` va `9` oraliqda bo'lsa, o'sha sonni o'zbekcha c
 <!-- PAGEBREAK --> 
 
 ### 17.
-
-##### Description
 
 Wahid amaki har kuni budilnik ovoziga uyg'onadilar. Budilnik ovozini eshitgach *yana-biroz, yana-biroz* 😴 deb doim budilnik ovozidan keyin ham bir qancha vaqtdan keyin o'rinlaridan turadilar. Shuning uchun Wahid amaki doim vaqtida o'rindan turish uchun yangi yechim topdilar. Endi budilnikni turishlari kerak bo'lgan vaqtdan 45 minut avvalroqqa to'g'rilab qo'yadigan bo'ldilar.
 
@@ -581,8 +553,6 @@ Budilnik to'g'rilanishi kerak bo'lgan vaqtning soat va minutini bir qatorda, ora
 <!-- PAGEBREAK -->
 
 ### 18.
-
-##### Description
 
 Imtihon natijasini anglatuvchi bitta butun musbat son `N`ni o'qing.
 > Agar **N** soni 
@@ -618,9 +588,7 @@ Jadvaldagi kiritilgan songa mos harf chop eting.
 --- 
 <!-- PAGEBREAK -->
 
-### 19.
-
-##### Yandex Taxi 🚕
+### 19. Yandex Taxi 🚕
 
 Yandex taxi Toshkent shahrida ancha-muncha ommalashib ketdi. Lekin, oddiy bir muammoni hali ham hal qilinmagani mijozlar va haydovchilar o'rtasida tez-tez tushunmovchilik va noroziliklarga sabab bo'lmoqda. Toshkent shahri bo'ylab taksi narxlari shunday belgilanadiki, agar mijozlar 1000ga karrali summa berishsa haydovchilarda qoldiq summani, ya'ni, 1000 so'mdan kam qaytimni berishda muammo yuzaga keladi. Ko'p hollarda haydovchilar qaytim haqida o'ylab ham o'tirmay jimgina ketib qolishadi. Bu o'z navbatida mijozlar o'rtasida noroziliklar tug'diradi.
 
@@ -654,8 +622,6 @@ Berilgan sonni **minglar** xonasigacha yaxlitlab chop eting.
 <!-- PAGEBREAK -->
 
 ### 20.
-
-##### Description
 
 Bitta belgi o'qib, shu belgini alifbo harfi, yoki boshqa belgi ekanligini aniqlaydigan dastur tuzing.
 
@@ -691,8 +657,6 @@ Agar kiritilgan belgi alifbo harfi bo'lsa `1` ni, aks holda `0` ni chop eting.
 <!-- PAGEBREAK -->
 
 ### 21.
-
-##### Description
 
 Masala sonini anglatuvchi `n` butun sonini o'qing. (`1 ≤ n ≤ 20`)
 
@@ -758,4 +722,3 @@ int main()
 
 --- 
 <!-- PAGEBREAK -->
-
